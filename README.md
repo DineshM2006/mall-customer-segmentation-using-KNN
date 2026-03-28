@@ -25,6 +25,9 @@
 
 Open http://localhost:8501 in your browser.
 
+for External browser here the link to check :https://mall-customer-segmentation-using-knn-gbqhfvhurbqpvv5hfpqrdf.streamlit.app/
+
+
 ## Features
 - Predict customer segment based on Annual Income and Spending Score.
 - Interactive visualization with your position marked.
